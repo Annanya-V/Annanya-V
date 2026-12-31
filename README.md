@@ -27,7 +27,9 @@ A practical AI-powered legal chatbot built using Python and Retrieval-Augmented 
 
 [View Repository](https://github.com/Annanya-V/legal-ai-chatbot)
 
-<!-- Add chatbot screenshot here -->
+<p align="center">
+  <img src="legal-ai-chatbot.png" width="700" alt="Legal AI Chatbot" />
+</p>
 
 ### Ultrasonic Distance Meter
 
