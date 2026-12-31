@@ -40,7 +40,7 @@ An Arduino-based project that uses an ultrasonic sensor to measure distance and 
 [View Repository](https://github.com/Annanya-V/ultrasonic-distance-meter)
 
 <p align="center">
-  <img src="ultrasonic-distance-meter.jpg" width="500" alt="Ultrasonic Distance Meter project" />
+  <img src="ultrasonic-distance-meter.jpeg" width="500" alt="Ultrasonic Distance Meter project" />
 </p>
 
 ## Technologies & Tools
